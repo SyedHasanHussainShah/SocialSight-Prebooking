@@ -76,7 +76,7 @@ export default function HeroScene() {
             <a className="button button--light" href="/api/auth/login">Start your circle <ArrowUpRight size={17} /></a>
             <a className="text-action" href="#how-it-works"><span className="play-icon"><Play size={12} fill="currentColor" /></span> Explore the experience</a>
           </div>
-          <div className="hero-note"><LockKeyhole size={14} /> Designed around on-device privacy</div>
+          <div className="hero-note"><LockKeyhole size={14} /> AI glasses · Wristband · Earbuds — designed around on-device privacy</div>
         </div>
 
         <div className="hero-stage" style={{ '--tilt-x': `${tilt.x}deg`, '--tilt-y': `${tilt.y}deg` }} aria-label="Floating SocialSight products">
@@ -91,11 +91,45 @@ export default function HeroScene() {
           {/* Companion User App Phone (on the right, positioned down but fully in view) */}
           <Phone className="phone--connect" src="/assets/socialsight-connect-screen-iphone.png" label="Companion app" alt="SocialSight companion app connection screen" showIsland showStatusBar />
           
-          {/* Companion Ergonomic Wristband (replaces watch, positioned lower on right) */}
-          <img className="hero-wristband" src="/assets/socialsight-wristband-clean.png" alt="SocialSight companion wristband" />
-          
-          {/* Companion Earbuds (positioned cleanly below splash phone) */}
-          <img className="hero-buds" src="/assets/socialsight-earbuds.png" alt="SocialSight companion earbuds" />
+          {/* AIoT companions: AI glasses, wristband and earbuds */}
+          <figure className="hero-product hero-product--glasses">
+            <video
+              src="/assets/socialsight-ai-glasses.mp4"
+              poster="/assets/socialsight-ai-glasses-poster.jpg"
+              autoPlay
+              muted
+              loop
+              playsInline
+              aria-label="SocialSight AI glasses with a camera module mounted on the frame"
+            />
+            <figcaption>AI GLASSES</figcaption>
+          </figure>
+
+          <figure className="hero-product hero-product--wristband">
+            <video
+              src="/assets/socialsight-wristband-prototype.mp4"
+              poster="/assets/socialsight-wristband-prototype-poster.jpg"
+              autoPlay
+              muted
+              loop
+              playsInline
+              aria-label="SocialSight wristband prototype with its circuit case and vibration motor"
+            />
+            <figcaption>WRISTBAND</figcaption>
+          </figure>
+
+          <figure className="hero-product hero-product--buds">
+            <video
+              src="/assets/socialsight-earbuds.mp4"
+              poster="/assets/socialsight-earbuds-poster.jpg"
+              autoPlay
+              muted
+              loop
+              playsInline
+              aria-label="SocialSight companion earbuds in their charging case"
+            />
+            <figcaption>EARBUDS</figcaption>
+          </figure>
         </div>
       </div>
       <div className="scroll-prompt"><span /> Scroll to explore <ArrowDownRight size={15} /></div>

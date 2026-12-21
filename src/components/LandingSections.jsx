@@ -324,15 +324,23 @@ function ProductSection() {
               <Ear size={15} /> THE EARBUDS
             </p>
             <h3>Made for the moments around you.</h3>
-            <p>Companion earbuds designed to keep your experience close, comfortable, and personal.</p>
+            <p>
+              Companion earbuds that speak names, directions and emotions privately, keeping your
+              experience close, comfortable, and personal.
+            </p>
             <a className="inline-link inline-link--light" href="/api/auth/login">
               Discover companion audio <ArrowRight size={17} />
             </a>
           </div>
-          <img
-            src="/assets/socialsight-earbuds-card.png"
-            alt="SocialSight companion earbuds in charging case"
-            className="product-buds"
+          <video
+            className="product-video product-video--buds"
+            src="/assets/socialsight-earbuds.mp4"
+            poster="/assets/socialsight-earbuds-poster.jpg"
+            autoPlay
+            muted
+            loop
+            playsInline
+            aria-label="SocialSight companion earbuds in their charging case"
           />
           <span className="sound-wave wave-a" />
           <span className="sound-wave wave-b" />

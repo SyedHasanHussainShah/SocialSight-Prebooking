@@ -1818,6 +1818,9 @@ h1 {
 }
 
 .product-card {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
   min-height: 600px;
   border: 1px solid rgba(198, 246, 240, 0.15);
   position: relative;
@@ -1850,7 +1853,11 @@ h1 {
 }
 
 .product-video {
-  position: absolute;
+  position: relative;
+  right: auto;
+  bottom: auto;
+  align-self: flex-end;
+  margin-top: auto;
   z-index: 3;
   object-fit: cover;
   border: 1px solid rgba(198, 246, 240, 0.22);
@@ -1860,7 +1867,7 @@ h1 {
 }
 
 .product-video--glasses {
-  width: min(600px, 54%);
+  width: min(620px, 62%);
   aspect-ratio: 16 / 9;
   right: 37px;
   bottom: 37px;
@@ -1868,7 +1875,7 @@ h1 {
 
 .product-video--wristband,
 .product-video--buds {
-  width: min(370px, 70%);
+  width: min(400px, 85%);
   aspect-ratio: 16 / 9;
   right: 24px;
   bottom: 28px;
@@ -2915,7 +2922,7 @@ h1 {
   .product-video--glasses,
   .product-video--wristband,
   .product-video--buds {
-    width: calc(100% - 48px);
+    width: 100%;
     right: 24px;
     bottom: 24px;
   }
@@ -3096,7 +3103,7 @@ h1 {
   .product-video--glasses,
   .product-video--wristband,
   .product-video--buds {
-    width: calc(100% - 40px);
+    width: 100%;
     right: 20px;
     bottom: 20px;
   }

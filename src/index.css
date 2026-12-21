@@ -1806,6 +1806,41 @@ h1 {
     linear-gradient(140deg, #172324, #0a1114 66%);
 }
 
+.product-card--glasses {
+  grid-column: 1 / -1;
+  min-height: 470px;
+  background: radial-gradient(circle at 78% 68%, rgba(88, 160, 223, 0.32), transparent 42%),
+    linear-gradient(140deg, #0b2636, #061319 72%);
+}
+
+.product-card--glasses .product-card-content {
+  max-width: 330px;
+}
+
+.product-video {
+  position: absolute;
+  z-index: 3;
+  object-fit: cover;
+  border: 1px solid rgba(198, 246, 240, 0.22);
+  border-radius: 18px;
+  box-shadow: -15px 25px 35px rgba(0, 0, 0, 0.5);
+  background: #f4f6f6;
+}
+
+.product-video--glasses {
+  width: min(620px, 57%);
+  aspect-ratio: 16 / 9;
+  right: 37px;
+  bottom: 37px;
+}
+
+.product-video--wristband {
+  width: min(390px, 72%);
+  aspect-ratio: 16 / 9;
+  right: 24px;
+  bottom: 28px;
+}
+
 .product-card-content {
   position: relative;
   z-index: 4;
@@ -2841,6 +2876,15 @@ h1 {
   .product-card {
     min-height: 455px;
   }
+  .product-card--glasses {
+    min-height: 500px;
+  }
+  .product-video--glasses,
+  .product-video--wristband {
+    width: calc(100% - 48px);
+    right: 24px;
+    bottom: 24px;
+  }
   .privacy-panel {
     min-height: 0;
   }
@@ -3014,6 +3058,12 @@ h1 {
     width: 300px;
     right: -50px;
     bottom: 12px;
+  }
+  .product-video--glasses,
+  .product-video--wristband {
+    width: calc(100% - 40px);
+    right: 20px;
+    bottom: 20px;
   }
   .privacy-content h2 {
     font-size: 38px;

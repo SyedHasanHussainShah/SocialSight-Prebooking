@@ -2,6 +2,7 @@ import {
   ArrowRight,
   ArrowUpRight,
   Check,
+  Camera,
   ChevronRight,
   CloudOff,
   Cpu,
@@ -253,13 +254,42 @@ function ProductSection() {
             with you.
           </h2>
           <p>
-            Your SocialSight experience extends beyond the phone with companion products designed
-            for everyday comfort and familiarity.
+            Your SocialSight experience extends beyond the phone with AIoT companion products —
+            glasses that see, a wristband that alerts, and earbuds that speak — designed for
+            everyday comfort and familiarity.
           </p>
         </ScrollReveal>
       </div>
       <div className="page-shell product-grid">
-        {/* Pic 10 & 11 Fix: Replaced Watch with the new Wristband */}
+        <ScrollReveal className="product-card product-card--glasses">
+          <div className="product-card-content">
+            <p className="product-kicker">
+              <Camera size={15} /> THE AI GLASSES
+            </p>
+            <h3>See the people around you, hands-free.</h3>
+            <p>
+              A lightweight camera module mounted on everyday glasses streams the scene to
+              SocialSight, so familiar faces and emotions can be recognised without holding up a
+              phone.
+            </p>
+            <a className="inline-link inline-link--light" href="/api/auth/login">
+              Explore the AI glasses <ArrowRight size={17} />
+            </a>
+          </div>
+          <video
+            className="product-video product-video--glasses"
+            src="/assets/socialsight-ai-glasses.mp4"
+            poster="/assets/socialsight-ai-glasses-poster.jpg"
+            autoPlay
+            muted
+            loop
+            playsInline
+            aria-label="SocialSight AI glasses with a camera module mounted on the frame"
+          />
+          <span className="product-ring ring-a" />
+          <span className="product-ring ring-b" />
+        </ScrollReveal>
+
         <ScrollReveal className="product-card product-card--wristband">
           <div className="product-card-content">
             <p className="product-kicker">
@@ -267,17 +297,22 @@ function ProductSection() {
             </p>
             <h3>Keep your circle within reach.</h3>
             <p>
-              A discreet, tactile companion wristband designed for all-day comfort. Delivers gentle
-              haptic feedback and instant recognition when someone from your circle is nearby.
+              A discreet, tactile companion wristband designed for all-day comfort. Its vibration
+              motor delivers gentle haptic alerts when someone from your circle is nearby.
             </p>
             <a className="inline-link inline-link--light" href="/api/auth/login">
               Explore the wristband <ArrowRight size={17} />
             </a>
           </div>
-          <img
-            src="/assets/socialsight-wristband-card.png"
-            alt="SocialSight ergonomic companion wristband with tactile button"
-            className="product-wristband"
+          <video
+            className="product-video product-video--wristband"
+            src="/assets/socialsight-wristband-prototype.mp4"
+            poster="/assets/socialsight-wristband-prototype-poster.jpg"
+            autoPlay
+            muted
+            loop
+            playsInline
+            aria-label="SocialSight wristband prototype with its circuit case and vibration motor"
           />
           <span className="product-ring ring-a" />
           <span className="product-ring ring-b" />
@@ -497,6 +532,7 @@ function ClosingAndFooter() {
               <a href="#family">Family Circle</a>
               <a href="#how-it-works">Recognition Engine</a>
               <a href="#family">Shared Memories</a>
+              <a href="#products">AI Glasses</a>
               <a href="#products">Companion Wristband</a>
               <a href="#products">Audio Earbuds</a>
               <a href="#privacy">User Companion App</a>

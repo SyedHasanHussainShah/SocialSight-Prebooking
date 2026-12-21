@@ -278,8 +278,8 @@ function ProductSection() {
           </div>
           <video
             className="product-video product-video--glasses"
-            src="/assets/socialsight-ai-glasses.mp4"
-            poster="/assets/socialsight-ai-glasses-poster.jpg"
+            src="/assets/socialsight-ai-glasses-alpha.webm"
+            poster="/assets/socialsight-ai-glasses-cutout.png"
             autoPlay
             muted
             loop
@@ -306,8 +306,8 @@ function ProductSection() {
           </div>
           <video
             className="product-video product-video--wristband"
-            src="/assets/socialsight-wristband-prototype.mp4"
-            poster="/assets/socialsight-wristband-prototype-poster.jpg"
+            src="/assets/socialsight-wristband-prototype-alpha.webm"
+            poster="/assets/socialsight-wristband-prototype-cutout.png"
             autoPlay
             muted
             loop
@@ -334,8 +334,8 @@ function ProductSection() {
           </div>
           <video
             className="product-video product-video--buds"
-            src="/assets/socialsight-earbuds.mp4"
-            poster="/assets/socialsight-earbuds-poster.jpg"
+            src="/assets/socialsight-earbuds-alpha.webm"
+            poster="/assets/socialsight-earbuds-cutout.png"
             autoPlay
             muted
             loop

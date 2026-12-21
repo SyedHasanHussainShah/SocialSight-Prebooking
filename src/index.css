@@ -447,10 +447,10 @@ h1 {
 /* Pic 8 Hero 3D Stage Composition */
 .hero-stage {
   position: absolute;
-  right: -45px;
-  top: -90px;
-  width: 710px;
-  height: 640px;
+  right: 0;
+  top: 6px;
+  width: 680px;
+  height: 575px;
   transform-style: preserve-3d;
   perspective: 1300px;
   transition: transform 0.3s ease-out;
@@ -639,10 +639,10 @@ h1 {
 
 /* Pic 8: Main Family Dashboard Phone */
 .phone--main {
-  width: 224px;
-  height: 468px;
-  left: 242px;
-  top: 116px;
+  width: 198px;
+  height: 414px;
+  left: 244px;
+  top: 82px;
   z-index: 4;
   animation: main-phone 7s ease-in-out infinite;
 }
@@ -653,10 +653,10 @@ h1 {
 
 /* Pic 8: Splash Mobile - Shifted more UP so it does NOT cut into the earbuds */
 .phone--splash {
-  width: 132px;
-  height: 282px;
-  left: 45px;
-  top: 160px; /* Moved UP from 226px */
+  width: 112px;
+  height: 240px;
+  left: 72px;
+  top: 178px;
   z-index: 2;
   animation: float-left 6.4s ease-in-out infinite;
 }
@@ -676,10 +676,10 @@ h1 {
 
 /* Pic 8: Companion Phone on the right - Slightly down but fully visible */
 .phone--connect {
-  width: 132px;
-  height: 280px;
-  right: 55px;
-  top: 248px;
+  width: 112px;
+  height: 238px;
+  right: 72px;
+  top: 238px;
   z-index: 3;
   animation: float-right 7.4s ease-in-out infinite;
 }
@@ -700,31 +700,27 @@ h1 {
   border-radius: 25px;
 }
 
-/* AIoT companion video tiles: AI glasses, wristband and earbuds */
+/* AIoT companions: transparent floating products, part of the hero scene */
 .hero-product {
   position: absolute;
   margin: 0;
-  overflow: hidden;
-  border: 1px solid rgba(198, 246, 240, 0.28);
-  border-radius: 16px;
-  background: #f4f6f6;
-  box-shadow: 0 24px 32px rgba(0, 0, 0, 0.48);
+  text-align: center;
 }
 
 .hero-product video {
   display: block;
   width: 100%;
-  aspect-ratio: 16 / 9;
-  object-fit: cover;
+  height: auto;
+  filter: drop-shadow(0 22px 18px rgba(0, 0, 0, 0.5));
 }
 
 .hero-product figcaption {
-  position: absolute;
-  left: 9px;
-  bottom: 9px;
-  padding: 4px 8px;
+  display: inline-block;
+  margin-top: 2px;
+  padding: 4px 9px;
+  border: 1px solid rgba(135, 216, 211, 0.35);
   border-radius: 999px;
-  background: rgba(4, 24, 31, 0.82);
+  background: rgba(4, 24, 31, 0.72);
   color: #c9f2ee;
   font-size: 8px;
   font-weight: 800;
@@ -733,28 +729,25 @@ h1 {
 
 .hero-product--glasses {
   z-index: 7;
-  width: 218px;
-  left: -6px;
-  top: 42px;
-  transform: rotate(-4deg);
+  width: 252px;
+  left: 2px;
+  top: 8px;
   animation: product-drift 7.5s ease-in-out infinite;
 }
 
 .hero-product--wristband {
   z-index: 7;
-  width: 198px;
-  right: -2px;
-  top: 62px;
-  transform: rotate(4deg);
+  width: 172px;
+  right: 8px;
+  top: 14px;
   animation: product-drift 8s -0.8s ease-in-out infinite reverse;
 }
 
 .hero-product--buds {
   z-index: 6;
-  width: 198px;
-  left: 4px;
-  bottom: 8px;
-  transform: rotate(3deg);
+  width: 196px;
+  left: 16px;
+  bottom: 26px;
   animation: product-drift 8.5s -1.3s ease-in-out infinite;
 }
 
@@ -1859,11 +1852,8 @@ h1 {
   align-self: flex-end;
   margin-top: auto;
   z-index: 3;
-  object-fit: cover;
-  border: 1px solid rgba(198, 246, 240, 0.22);
-  border-radius: 18px;
-  box-shadow: -15px 25px 35px rgba(0, 0, 0, 0.5);
-  background: #f4f6f6;
+  object-fit: contain;
+  filter: drop-shadow(-12px 22px 18px rgba(0, 0, 0, 0.5));
 }
 
 .product-video--glasses {
